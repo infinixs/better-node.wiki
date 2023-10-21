@@ -63,5 +63,5 @@ Use this function to print a specific document or file on a specified printer.
 ## `npm.install("") / npm.global.install()`
 This function installs a specific npm package.
 
-## `npm.uninstall("") / npm.global.install()`
+## `npm.uninstall("") / npm.global.uninstall()`
 This function uninstalls a specific npm package.
