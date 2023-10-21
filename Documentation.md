@@ -60,8 +60,8 @@ This function creates an HTTP server on the specified port, sends a specific HTM
 ## `print("file", "printername")`
 Use this function to print a specific document or file on a specified printer.
 
-## `npm.install("")`
+## `npm.install("") / npm.global.install()`
 This function installs a specific npm package.
 
-## `npm.uninstall("")`
+## `npm.uninstall("") / npm.global.install()`
 This function uninstalls a specific npm package.
