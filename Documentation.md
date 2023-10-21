@@ -1,43 +1,67 @@
-Functions
+# Functions
 
-system.shutdown() shutdown the pc
-system.restart() restart the pc
-system.sleep() make the pc sleep
+## `system.shutdown()`
+This function allows you to power off the computer.
 
-var text = font("text", "red") change font style ("blue","red","green","yellow","bold","ul")
+## `system.restart()`
+Use this function to reboot the computer.
 
-console.execute("start") run a command
+## `system.sleep()`
+This function puts the computer into sleep mode.
 
-console.warn("warn!") console warn improvement
-console.info() console info improvement
+## `var text = font("text", "red")`
+This function lets you change the text style. You can choose from various colors ("blue," "red," "green," "yellow") and apply styles like "bold" or "ul" (underline).
 
-let input = console.input("whats your name") request an input on the terminal
+## `console.execute("start")`
+Use this function to run a specific command in the console.
 
-await sleep(3232); wait NUMBERms before running the next code
+## `console.warn("warn!")`
+This function enables you to issue a warning in the console. It's useful for reporting potential issues or error situations.
 
-let random1 = random(1,2) request a random number from NUMBER to NUMBER2
+## `console.info()`
+This function allows you to log information to the console. It's useful for logging and debugging purposes.
 
-fetch("https://www.google.com") make an http request
+## `let input = console.input("What's your name")`
+This function prompts the user for input through the console. The text specified as an argument will be displayed as a prompt for the user.
 
-let path = readFile("path") read file content
-writeFile("hi.txt", "content") write or create a file
-mkdir("hi2") create a directory
-rmdir("hi2") remove a directory
-delFile("hi.txt") delete a file
+## `await sleep(3232)`
+This function makes the program wait for the specified number of milliseconds before executing the next code.
 
-getpackage(); get package.json file
+## `let random1 = random(1, 2)`
+This function returns a random number within the specified range (in this case, between 1 and 2).
 
-require.json() get every json file you want
+## `fetch("https://www.google.com")`
+Use this function to make an HTTP request to a specific URL.
 
-new Server(port).Send("<div>").Start(); create an http server
+## `let path = readFile("path")`
+This function reads the content of a specific file and returns it.
 
-print("file","printername") print a document or file
+## `writeFile("hi.txt", "content")`
+With this function, you can write or create a file with a specific name and content.
 
-npm.install("") install a npm package
-npm.uninstall("") uninstall an npm package
-npm.global.install("") install a global npm package
-npm.global.uninstall("") uninstall a global npm package
+## `mkdir("hi2")`
+This function creates a new directory with the specified name.
 
+## `rmdir("hi2")`
+This function removes an existing directory with the specified name.
 
+## `delFile("hi.txt")`
+Use this function to delete a specific file.
 
+## `getpackage()`
+This function returns the content of the `package.json` file.
 
+## `require.json()`
+This function allows you to request and retrieve the content of specific JSON files.
+
+## `new Server(port).Send("<div>").Start()`
+This function creates an HTTP server on the specified port, sends a specific HTML response ("<div>"), and starts the server.
+
+## `print("file", "printername")`
+Use this function to print a specific document or file on a specified printer.
+
+## `npm.install("")`
+This function installs a specific npm package.
+
+## `npm.uninstall("")`
+This function uninstalls a specific npm package.
